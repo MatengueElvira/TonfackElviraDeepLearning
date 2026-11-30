@@ -41,7 +41,7 @@ def page_accueil():
         "thoraciques en NORMAL ou PNEUMONIA. Le module 2 prevoit le cours de l'action "
         "Samsung sur 20 jours ouvres avec Neural Prophet."
     )
-    st.warning("Outil pedagogique. Il ne remplace pas l'avis d'un medecin et ne doit pas servir au diagnostic.")
+    st.warning("Il ne remplace pas l'avis d'un medecin et ne doit pas servir au diagnostic.")
 
 
 def page_module1():
