@@ -20,16 +20,16 @@ st.set_page_config(page_title="Radiographie thoracique - Pneumonie", layout="wid
 WEIGHTS = HERE / "pneumonia_best.pt"
 CONFIG = HERE / "model_config.json"
 
-# Palette de couleurs utilisee partout (interface et graphiques)
+# Palette de couleurs utilisee partout
 NAVY = "#12263A"
 TEAL = "#0F766E"
 RED = "#C2410C"
 GREEN = "#15803D"
 GREY = "#64748B"
 
-# ---------------------------------------------------------------------------
+
 # Mise en forme : feuille de style appliquee a toute l'application
-# ---------------------------------------------------------------------------
+
 CSS = """
 <style>
 .block-container {padding-top: 3.6rem; max-width: 1200px;}
@@ -132,11 +132,11 @@ def style_axes(ax):
     ax.tick_params(labelsize=9)
 
 
-# ---------------------------------------------------------------------------
+
 # Pages
-# ---------------------------------------------------------------------------
+
 def page_accueil():
-    hero("Projet Deep Learning - M2 Data Science",
+    hero("Projet Deep Learning Tonfack Elvira - M2 Data Science",
          "Deux modules : classification de radiographies et prevision d'un cours de bourse.")
     st.write(
         "Cette application regroupe deux modules. Le module 1 classe des radiographies "
